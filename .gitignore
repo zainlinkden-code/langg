@@ -1,0 +1,12 @@
+@"
+.env
+**/.env
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
+node_modules/
+.vscode/
+langsmith/langsmith-masterclass/
+manim-mcp-server/
+"@ | Set-Content .gitignore
